@@ -1,0 +1,202 @@
+[
+  {
+    "code": "P0171",
+    "brand": "Toyota",
+    "title": "System Too Lean (Bank 1)",
+    "severity": "Medium",
+    "can_drive": "Yes",
+    "what_it_means": "The engine is receiving too much air or too little fuel, making the air-fuel mixture 'thin'.",
+    "common_causes_ng": [
+      "Dirty Mass Air Flow (MAF) sensor due to dust accumulation",
+      "Clogged fuel injectors caused by low-quality fuel",
+      "Vacuum leaks from cracked rubber hoses in high heat"
+    ],
+    "what_to_check_first": [
+      "Check the air filter and clean the MAF sensor",
+      "Check for hissing sounds around the engine intake",
+      "Test fuel pump pressure"
+    ],
+    "risk_if_ignored": "Poor engine performance, overheating, and potential damage to the pistons over time.",
+    "cost_range_ngn": "₦15,000 - ₦75,000"
+  },
+  {
+    "code": "P0100",
+    "brand": "Toyota",
+    "title": "Mass Air Flow (MAF) Circuit Malfunction",
+    "severity": "Medium",
+    "can_drive": "Short trips only",
+    "what_it_means": "The computer isn't getting the right signal from the sensor that measures how much air enters the engine.",
+    "common_causes_ng": [
+      "Extremely dirty or dusty air filter clogging the sensor",
+      "Faulty wiring or loose connector due to vibration on bad roads",
+      "Counterfeit or poor-quality replacement sensors"
+    ],
+    "what_to_check_first": [
+      "Inspect the MAF sensor connector for corrosion",
+      "Clean the sensor with specialized MAF cleaner",
+      "Ensure the air intake tube is tightly secured"
+    ],
+    "risk_if_ignored": "Stalling, very poor fuel economy, and heavy black smoke from the exhaust.",
+    "cost_range_ngn": "₦30,000 - ₦95,000"
+  },
+  {
+    "code": "P0300",
+    "brand": "Toyota",
+    "title": "Random or Multiple Cylinder Misfire",
+    "severity": "Critical",
+    "can_drive": "No",
+    "what_it_means": "The engine's cylinders are failing to ignite the fuel properly at random times.",
+    "common_causes_ng": [
+      "Adulterated or low-octane fuel common in some stations",
+      "Worn out spark plugs that have exceeded their lifespan",
+      "Weak battery or failing alternator affecting ignition voltage"
+    ],
+    "what_to_check_first": [
+      "Inspect all spark plugs for carbon buildup",
+      "Test the ignition coils (Induction coils)",
+      "Try adding a high-quality fuel injector cleaner"
+    ],
+    "risk_if_ignored": "Complete engine failure and destruction of the catalytic converter.",
+    "cost_range_ngn": "₦25,000 - ₦180,000"
+  },
+  {
+    "code": "P0301",
+    "brand": "Toyota",
+    "title": "Cylinder 1 Misfire Detected",
+    "severity": "Critical",
+    "can_drive": "Short trips only",
+    "what_it_means": "The computer has identified that specifically Cylinder 1 is not firing correctly.",
+    "common_causes_ng": [
+      "Faulty ignition coil on Cylinder 1",
+      "Fouled spark plug due to oil leakage or bad fuel",
+      "Electrical wiring harness damage"
+    ],
+    "what_to_check_first": [
+      "Swap the ignition coil from Cylinder 1 to Cylinder 2 to see if the code changes",
+      "Inspect the spark plug in Cylinder 1",
+      "Check the fuel injector for Cylinder 1"
+    ],
+    "risk_if_ignored": "Engine shaking (vibration), loss of power, and increased fuel consumption.",
+    "cost_range_ngn": "₦12,000 - ₦55,000"
+  },
+  {
+    "code": "P0420",
+    "brand": "Toyota",
+    "title": "Catalytic Converter Efficiency Low",
+    "severity": "Medium",
+    "can_drive": "Yes",
+    "what_it_means": "The 'Indomie' (catalytic converter) is no longer effectively cleaning the exhaust gases.",
+    "common_causes_ng": [
+      "Use of leaded or high-sulfur fuel",
+      "Previous engine misfires damaging the converter internals",
+      "Exhaust leaks before the converter"
+    ],
+    "what_to_check_first": [
+      "Check for exhaust leaks at the manifold",
+      "Check the downstream Oxygen sensor readings",
+      "Inspect if the converter has been gutted (removed by previous mechanics)"
+    ],
+    "risk_if_ignored": "Failed emissions tests and eventually a clogged exhaust that stops the car.",
+    "cost_range_ngn": "₦150,000 - ₦650,000"
+  },
+  {
+    "code": "P0130",
+    "brand": "Toyota",
+    "title": "O2 Sensor Circuit (Bank 1 Sensor 1)",
+    "severity": "Medium",
+    "can_drive": "Yes",
+    "what_it_means": "The front Oxygen sensor is not communicating properly with the car's computer.",
+    "common_causes_ng": [
+      "Sensor contamination from 'dirty' fuel",
+      "Melted wires due to extreme engine bay heat",
+      "Aging sensor reaching the end of its life"
+    ],
+    "what_to_check_first": [
+      "Inspect the wiring harness for burns or breaks",
+      "Check the sensor connector for oil or water ingress",
+      "Verify the heater circuit of the sensor"
+    ],
+    "risk_if_ignored": "High fuel consumption and poor throttle response.",
+    "cost_range_ngn": "₦35,000 - ₦110,000"
+  },
+  {
+    "code": "P0440",
+    "brand": "Toyota",
+    "title": "EVAP System Malfunction",
+    "severity": "Low",
+    "can_drive": "Yes",
+    "what_it_means": "There is a fault in the system that prevents gasoline vapors from escaping into the air.",
+    "common_causes_ng": [
+      "Loose, damaged, or non-original gas cap",
+      "Cracked charcoal canister due to age and rough roads",
+      "Disconnected vacuum lines"
+    ],
+    "what_to_check_first": [
+      "Tighten the gas cap until it clicks",
+      "Inspect the gas cap seal for cracks",
+      "Check the EVAP purge valve"
+    ],
+    "risk_if_ignored": "Slightly higher fuel loss due to evaporation and fuel smell around the car.",
+    "cost_range_ngn": "₦5,000 - ₦90,000"
+  },
+  {
+    "code": "P0442",
+    "brand": "Toyota",
+    "title": "EVAP System Leak (Small)",
+    "severity": "Low",
+    "can_drive": "Yes",
+    "what_it_means": "The system has detected a very tiny leak of fuel vapors.",
+    "common_causes_ng": [
+      "A pinhole leak in a fuel vapor hose",
+      "A slightly loose gas cap",
+      "Dust/dirt preventing the vent valve from sealing perfectly"
+    ],
+    "what_to_check_first": [
+      "Inspect the gas cap and replace if the rubber seal is dry",
+      "Check the fuel tank filler neck for rust or debris",
+      "Look for small cracks in the EVAP hoses"
+    ],
+    "risk_if_ignored": "Mainly environmental impact and a persistent Check Engine light.",
+    "cost_range_ngn": "₦5,000 - ₦45,000"
+  },
+  {
+    "code": "P0500",
+    "brand": "Toyota",
+    "title": "Vehicle Speed Sensor (VSS) Malfunction",
+    "severity": "Medium",
+    "can_drive": "Short trips only",
+    "what_it_means": "The car's computer doesn't know how fast the vehicle is moving.",
+    "common_causes_ng": [
+      "Damaged wiring or sensor from hitting deep potholes",
+      "Faulty sensor due to moisture or road debris",
+      "Issues with the instrument cluster (speedometer)"
+    ],
+    "what_to_check_first": [
+      "Check if the speedometer is working while driving",
+      "Inspect the sensor and wiring on the transmission",
+      "Check ABS wheel speed sensors (on newer Corollas)"
+    ],
+    "risk_if_ignored": "Erratic transmission shifting and loss of cruise control or ABS functions.",
+    "cost_range_ngn": "₦20,000 - ₦75,000"
+  },
+  {
+    "code": "P0115",
+    "brand": "Toyota",
+    "title": "Engine Coolant Temp Circuit Malfunction",
+    "severity": "Critical",
+    "can_drive": "No",
+    "what_it_means": "The computer cannot read the engine temperature, which is dangerous in a hot climate.",
+    "common_causes_ng": [
+      "Corroded sensor terminals from using plain water instead of coolant",
+      "Wiring damage due to engine heat or rodents",
+      "Thermostat stuck open or closed"
+    ],
+    "what_to_check_first": [
+      "Check the coolant level (only when the engine is cold)",
+      "Inspect the sensor connector for green corrosion",
+      "Test the sensor resistance with a multimeter"
+    ],
+    "risk_if_ignored": "Severe engine overheating (warped cylinder head) or failure to start when cold.",
+    "cost_range_ngn": "₦15,000 - ₦55,000"
+  }
+]
